@@ -11,7 +11,11 @@ redirect_from:
 
 <div class="art-home">
   <span class="anchor" id="about-me"></span>
-  <div class="art-cursor-glow" data-cursor-glow aria-hidden="true"></div>
+  <div class="art-cursor-ambient" data-cursor-ambient aria-hidden="true"></div>
+  <div class="art-cursor-glow" data-cursor-glow aria-hidden="true">
+    <span class="art-cursor-glow__ring"></span>
+    <span class="art-cursor-glow__dot"></span>
+  </div>
 
   <section class="art-hero" data-art-scene>
     <div class="art-hero__wash art-hero__wash--one" data-depth="18"></div>
@@ -38,8 +42,10 @@ redirect_from:
 
     <div class="art-hero__visual" aria-hidden="true">
       <div class="art-orbit" data-depth="24">
-        <span></span>
-        <span></span>
+        <div class="art-orbit__spinner">
+          <span></span>
+          <span></span>
+        </div>
       </div>
       <div class="art-portrait" data-depth="-20">
         <img src="images/dmy.jpeg" alt="">
@@ -64,7 +70,7 @@ redirect_from:
     <div class="art-paper-grid">
       <article class="art-paper art-paper--featured reveal-on-scroll">
         <a class="art-paper__image" href="https://jixiii.github.io/bp-phase-project-page/">
-          <span class="art-paper__badge">arXiv 2026</span>
+          <span class="art-paper__badge art-paper__badge--preprint">arXiv 2026</span>
           <img src="images/paper/bpphase.png" alt="Controllable Text-to-Motion Generation via Modular Body-Part Phase Control preview">
         </a>
         <div class="art-paper__body">
@@ -92,8 +98,23 @@ redirect_from:
       </article>
 
       <article class="art-paper reveal-on-scroll">
+        <a class="art-paper__image" href="https://jixiii.github.io/MIB-BodyPartPhase/">
+          <span class="art-paper__badge">PG 2026</span>
+          <img src="images/paper/MIBPhase.png" alt="Motion In-Betweening preview">
+        </a>
+        <div class="art-paper__body">
+          <h3><a href="https://jixiii.github.io/MIB-BodyPartPhase/">Towards Generative and Editable Motion In-Betweening Through Part-Wise Phase Representation</a></h3>
+          <p><strong>Minyue Dai</strong>, Ke Fan, Bin Ji, Haoran Xu, Haoyu Zhao, Junting Dong, Jingbo Wang, Bo Dai</p>
+          <div class="art-paper__links">
+            <a href="https://jixiii.github.io/MIB-BodyPartPhase/">Project</a>
+            <a href="https://arxiv.org/abs/2503.08180">Paper</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="art-paper reveal-on-scroll">
         <a class="art-paper__image" href="https://vankouf.github.io/MotionMillion/">
-          <span class="art-paper__badge">ICCV 2025 Highlight</span>
+          <span class="art-paper__badge art-paper__badge--highlight">ICCV 2025 Highlight</span>
           <img src="images/paper/gotozero.png" alt="Go to Zero preview">
         </a>
         <div class="art-paper__body">
@@ -102,21 +123,6 @@ redirect_from:
           <div class="art-paper__links">
             <a href="https://vankouf.github.io/MotionMillion/">Project</a>
             <a href="https://arxiv.org/abs/2507.07095">Paper</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="art-paper reveal-on-scroll">
-        <a class="art-paper__image" href="https://jixiii.github.io/MIB-BodyPartPhase/">
-          <span class="art-paper__badge">arXiv 2025</span>
-          <img src="images/paper/MIBPhase.png" alt="Motion In-Betweening preview">
-        </a>
-        <div class="art-paper__body">
-          <h3><a href="https://jixiii.github.io/MIB-BodyPartPhase/">Towards Synthesized and Editable Motion In-Betweening Through Part-Wise Phase Representation</a></h3>
-          <p><strong>Minyue Dai</strong>, Ke Fan, Bin Ji, Haoyu Zhao, Junting Dong, Jingbo Wang, Bo Dai</p>
-          <div class="art-paper__links">
-            <a href="https://jixiii.github.io/MIB-BodyPartPhase/">Project</a>
-            <a href="http://arxiv.org/abs/2503.08180">Paper</a>
           </div>
         </div>
       </article>
@@ -137,7 +143,7 @@ redirect_from:
       </article>
 
       <article class="art-paper reveal-on-scroll">
-        <a class="art-paper__image" href="https://arxiv.org/abs/2506.05338">
+        <a class="art-paper__image" href="https://bfm4humanoid.github.io/">
           <span class="art-paper__badge">ICRA 2026</span>
           <img src="images/paper/BFM_main.png" alt="Behavior Foundation Model preview">
         </a>
@@ -152,12 +158,12 @@ redirect_from:
       </article>
 
       <article class="art-paper reveal-on-scroll">
-        <a class="art-paper__image" href="https://arxiv.org/abs/2503.07281">
-          <span class="art-paper__badge">arXiv 2025</span>
+        <a class="art-paper__image" href="https://smap-project.github.io/">
+          <span class="art-paper__badge art-paper__badge--preprint">arXiv 2025</span>
           <img src="images/paper/smap.jpg" alt="SMAP preview">
         </a>
         <div class="art-paper__body">
-          <h3><a href="https://arxiv.org/abs/2503.07281">SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control</a></h3>
+          <h3><a href="https://smap-project.github.io/">SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control</a></h3>
           <p>Haoyu Zhao, Sixu Lin, Qingwei Ben, <strong>Minyue Dai</strong>, Hao Fei, Jiangmiao Pang, Jingbo Wang, Junting Dong, Hua Zou</p>
           <div class="art-paper__links">
             <a href="https://smap-project.github.io/">Project</a>
