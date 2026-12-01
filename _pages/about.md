@@ -78,6 +78,20 @@ redirect_from:
       </article>
 
       <article class="art-paper reveal-on-scroll">
+        <a class="art-paper__image" href="https://arxiv.org/abs/2509.22207">
+          <span class="art-paper__badge">AAAI 2027</span>
+          <img src="images/paper/biflowgnn.png" alt="BiFlowGNN preview">
+        </a>
+        <div class="art-paper__body">
+          <h3><a href="https://arxiv.org/abs/2509.22207">BiFlowGNN: Amortized Inverse Reasoning for Dissipative Fluid Dynamics</a></h3>
+          <p>Mu Huang, Linning Xu, <strong>Minyue Dai</strong>, Yidi Shao, Bo Dai</p>
+          <div class="art-paper__links">
+            <a href="https://arxiv.org/abs/2509.22207">Paper</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="art-paper reveal-on-scroll">
         <a class="art-paper__image" href="https://vankouf.github.io/MotionMillion/">
           <span class="art-paper__badge">ICCV 2025 Highlight</span>
           <img src="images/paper/gotozero.png" alt="Go to Zero preview">
